@@ -1,3 +1,1 @@
--- roblox-agent remote script source
--- Update this file to push new code to your executor
-print("[Remote] Agent heartbeat OK")
+Ah0LAhtQCgkCCQIbDRUXDB9FEUMIFwBdRlVWFQAKDwMbHQpI
